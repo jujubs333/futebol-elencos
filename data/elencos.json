@@ -3066,6 +3066,12 @@
         "numero": 28
       },
       {
+        "id": 318606,
+        "nome": "Loide",
+        "posicao": "Attacker",
+        "numero": 45
+      },
+      {
         "id": 330924,
         "nome": "Andrés Gómez",
         "posicao": "Attacker",
@@ -4178,6 +4184,12 @@
         "nome": "João Carlos",
         "posicao": "Attacker",
         "numero": 21
+      },
+      {
+        "id": 5324164,
+        "nome": "Gabriel Capella Chaves",
+        "posicao": "Attacker",
+        "numero": 90
       }
     ],
     "142": [
@@ -5052,6 +5064,12 @@
         "numero": 9
       },
       {
+        "id": 338716,
+        "nome": "Saymom",
+        "posicao": "Attacker",
+        "numero": 99
+      },
+      {
         "id": 421773,
         "nome": "Guilherme Kauan Lucio Ferreira",
         "posicao": "Attacker",
@@ -5774,15 +5792,9 @@
         "numero": 3
       },
       {
-        "id": 130645,
-        "nome": "Alan Ruschel",
-        "posicao": "Defender",
-        "numero": 28
-      },
-      {
         "id": 187032,
         "nome": "Diogo Barbosa",
-        "posicao": "Midfielder",
+        "posicao": "Defender",
         "numero": 16
       },
       {
@@ -6907,8 +6919,8 @@
       },
       {
         "id": 298951,
-        "nome": "Igor Maduro De Oliveira",
-        "posicao": "Midfielder",
+        "nome": "Igor",
+        "posicao": "Defender",
         "numero": 2
       },
       {
@@ -6988,6 +7000,12 @@
         "nome": "David Miguel De Souza Arcanjo",
         "posicao": "Midfielder",
         "numero": 20
+      },
+      {
+        "id": 422240,
+        "nome": "Pedro Felipetto",
+        "posicao": "Midfielder",
+        "numero": 50
       },
       {
         "id": 423650,
@@ -7803,8 +7821,8 @@
       },
       {
         "id": 95831,
-        "nome": "Christian Ortiz",
-        "posicao": "Defender",
+        "nome": "Christian Ortíz",
+        "posicao": "Attacker",
         "numero": 8
       },
       {
@@ -8481,6 +8499,6 @@
       }
     ]
   },
-  "ultima_atualizacao": "2026-11-13T18:05:06.602Z",
+  "ultima_atualizacao": "2026-11-15T10:28:18.689Z",
   "total_times": 40
 }

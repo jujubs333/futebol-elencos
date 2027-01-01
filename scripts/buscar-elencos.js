@@ -72,6 +72,7 @@ const DB_TIMES = [
   {nome: 'Remo', id: 1198},
   {nome: 'Volta Redonda', id: 7814},
   {nome: 'Ferroviária', id: 7826},
+  {nome: 'Maringá', id: 17715},
   {nome: 'CSA', id: 150},
   {nome: 'ABC', id: 754},
   {nome: 'Sampaio Corrêa', id: 155},
